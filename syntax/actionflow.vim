@@ -1,5 +1,4 @@
 " SPDX-License-Identifier: Apache-2.0
-" Copyright (c) 2026 WhaTap Labs
 " Vim syntax file
 " Language: VIRCA ActionFlow (.flow)
 " The ActionBook language with FLOW_NATIVES added and FLOW_EXCLUDED removed

@@ -1,5 +1,4 @@
 " SPDX-License-Identifier: Apache-2.0
-" Copyright (c) 2026 WhaTap Labs
 " Vim syntax file
 " Language: VIRCA ActionBook (.book, .act)
 " Keywords follow crates/actionbook/src/parser.rs; builtins are NATIVES in crates/actionbook/src/natives.rs.
